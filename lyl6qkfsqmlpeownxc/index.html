@@ -13,7 +13,7 @@ input,select,button{background:var(--card2);color:var(--txt);border:1px solid va
 input[type=search]{min-width:210px;flex:1}button{cursor:pointer;font-size:12.5px}button.active{background:#1f6feb;border-color:#388bfd;color:#fff}
 label.ck{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;cursor:pointer}
 main{padding:14px 24px}.cnt{color:var(--muted);font-size:12px;margin-bottom:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:13px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px}
 .card:hover{border-color:#3c5575}.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
 .ch{font-size:14.5px;font-weight:700}.meta{font-size:11.5px;color:var(--muted);margin-top:2px}
@@ -26,6 +26,25 @@ main{padding:14px 24px}.cnt{color:var(--muted);font-size:12px;margin-bottom:10px
 a.go{display:block;text-align:center;background:#1f6feb;color:#fff;text-decoration:none;border-radius:7px;padding:7px;font-weight:600;font-size:12.5px}
 a.go:hover{background:#388bfd}
 details summary{cursor:pointer;color:var(--muted);font-size:12px}
+@media (max-width:760px){
+  header{position:static;padding:12px 12px 10px}
+  h1{font-size:17px;line-height:1.3}
+  .sub{font-size:11.5px;line-height:1.4}
+  .kpis{margin-top:8px;gap:5px}
+  .kpi{padding:4px 8px;font-size:11px}.kpi b{font-size:13px}
+  .filters{gap:5px;margin-top:8px}
+  input,select,button{font-size:12.5px;padding:7px 8px}
+  input[type=search],#exclude{min-width:0;flex:1 1 100%}
+  select{flex:1 1 calc(50% - 5px);min-width:0;max-width:100%}
+  label.ck{flex:1 1 100%;font-size:12px}
+  #cats button{flex:1 1 auto}
+  main{padding:10px 12px}
+  .grid{grid-template-columns:1fr;gap:10px}
+  .card{padding:12px}
+  .top{gap:6px}.ch{font-size:14px}.val b{font-size:15px}
+  .cond,.full{max-height:200px}
+  a.go{padding:9px}
+}
 </style></head><body>
 <header><h1><span>💎 Ценные розыгрыши</span> — строгий отбор</h1>
 <div class="sub">Только подписка на каналы · техника / крипта / Stars / Premium / вещи / деньги через бота / цифра от $50 · без приглашений, курсов, гаданий, мероприятий</div>
