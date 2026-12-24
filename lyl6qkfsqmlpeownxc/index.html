@@ -17,6 +17,7 @@ main{padding:14px 24px}.cnt{color:var(--muted);font-size:12px;margin-bottom:10px
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px}
 .card:hover{border-color:#3c5575}.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
 .ch{font-size:14.5px;font-weight:700}.meta{font-size:11.5px;color:var(--muted);margin-top:2px}
+.card{min-width:0}.ch,.meta,.vtype,.cond,.full{overflow-wrap:anywhere;word-break:break-word}
 .val{text-align:right;white-space:nowrap}.val b{display:block;font-size:16px;color:var(--gold)}
 .vtype{font-size:11px;color:var(--muted)}
 .row{display:flex;gap:6px;flex-wrap:wrap}.chip{background:#1d2837;border:1px solid #2b3b50;border-radius:5px;padding:2px 7px;font-size:11px;color:#c6d5e8}
@@ -38,9 +39,9 @@ details summary{cursor:pointer;color:var(--muted);font-size:12px}
   select{flex:1 1 calc(50% - 5px);min-width:0;max-width:100%}
   label.ck{flex:1 1 100%;font-size:12px}
   #cats button{flex:1 1 auto}
-  main{padding:10px 12px}
-  .grid{grid-template-columns:1fr;gap:10px}
-  .card{padding:12px}
+  main{padding:10px 12px;min-width:0;max-width:100vw;overflow-x:hidden}
+  .grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .card{padding:12px;min-width:0;max-width:100%}
   .top{gap:6px}.ch{font-size:14px}.val b{font-size:15px}
   .cond,.full{max-height:200px}
   a.go{padding:9px}
